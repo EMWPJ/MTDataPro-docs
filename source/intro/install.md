@@ -56,23 +56,30 @@ MTDataPro/
 
 首次运行注册版本需要激活：
 
-1. 双击 `MTDPxxxx.exe` 启动 MTDataPro
-2. 在授权对话框中输入序列号
-3. 点击"验证"完成注册
+1. 将 `MTDPxxxx.exe` 与同目录下的 `MTDPxxxx.lic`（或 `license.lic`）放在同一文件夹
+2. 双击 `MTDPxxxx.exe` 启动 MTDataPro
+3. 若提示授权，按对话框说明输入序列号或确认硬件绑定
 
 序列号与电脑硬件绑定，每个序列号只能在授权的电脑上使用。
 
 ## 首次配置
 
-首次运行时建议设置以下路径：
+首次运行建议完成以下设置（**MTDP Setting** 菜单）：
 
-- **工程目录**：存储工程文件的默认位置
-- **数据目录**：原始数据文件的位置
-- **临时目录**：处理过程中的临时文件（建议使用 `tmp/` 目录）
+| 设置项 | 菜单 | 说明 |
+|:---|:---|:---|
+| 标定路径 | **Box Calibration Dir** / **Sensor Calibration Dir** | CLB/CLC 标定文件目录 |
+| 多路径管理 | **Manage Calibration Paths** | 添加多个标定搜索路径 |
+| 临时目录 | **Tempory File Path** | 处理临时文件（可用发布包内 `tmp/`） |
+| 并行线程 | **Max Threads** | 建议设为 CPU 核心数 |
+
+新建工程时在对话框中指定**工程目录**与**数据目录**即可。
 
 ### 选择界面语言
 
-MTDataPro 支持中英文界面，可在"设置"中切换。
+1. 选择 **MTDP Setting → 语言/Language**
+2. 选择 **Chinese** 或 **English**
+3. 重启软件后生效
 
 ## 外部依赖
 
@@ -80,11 +87,8 @@ MTDataPro 依赖以下外部库（已包含在压缩包中）：
 
 | 依赖 | 用途 |
 |------|------|
-| Intel MKL | 数学核心库，用于 FFT 计算 |
-| FFTW | 快速傅里叶变换库 |
-| PyTorch | 深度学习运行时（torch.dll, torch_cpu.dll, c10.dll, fbgemm.dll, libiomp5md.dll, mklml.dll, torch_global_deps.dll等） |
-| TBB | 线程构建块 |
-| 仪器 DLL | 各仪器专用通信库 |
+| Intel MKL / FFTW | 数学运算与 FFT |
+| 其他 DLL | 仪器通信、图形界面等运行时库（已随包提供） |
 
 ## 常见问题
 

@@ -1,4 +1,6 @@
-# 附录B: 参数说明表
+# 附录 B：参数说明表（进阶参考）
+
+> 本附录列出 Process Schema 与估计器内部参数名及默认值，供需要精细调参的用户查阅。日常处理保持默认或按第 5、6 章操作即可，**无需记忆下表**。
 
 ## 处理方案参数
 
@@ -166,7 +168,6 @@
 | 6 | RMT Site | .tr1, .tr2, .tr3 |
 | 7 | ATTS Site | .atts, .atinfo |
 | 8 | AGEXXL Site | .dat |
-| -1 | Synthetic Site | .timeseries |
 | 100+ | Source Site | 源站点 |
 | 200+ | Multiple Site | 多文件合并站点 |
 
