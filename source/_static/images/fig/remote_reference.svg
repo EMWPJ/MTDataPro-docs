@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="547.2pt" height="432.864pt" viewBox="0 0 547.2 432.864" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T00:53:54.460378</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432.864 
+L 547.2 432.864 
+L 547.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.92 56.063314 
+L 530.28 56.063314 
+Q 535.6368 56.063314 535.6368 50.904 
+L 535.6368 16.508571 
+Q 535.6368 11.349257 530.28 11.349257 
+L 16.92 11.349257 
+Q 11.5632 11.349257 11.5632 16.508571 
+L 11.5632 50.904 
+Q 11.5632 56.063314 16.92 56.063314 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #fdf1d6; stroke: #d99a1b; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 57.5424 296.831314 
+L 217.3536 296.831314 
+Q 225.3888 296.831314 225.3888 289.092343 
+L 225.3888 117.975086 
+Q 225.3888 110.236114 217.3536 110.236114 
+L 57.5424 110.236114 
+Q 49.5072 110.236114 49.5072 117.975086 
+L 49.5072 289.092343 
+Q 49.5072 296.831314 57.5424 296.831314 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #eaf2fb; stroke: #2f80c3; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 329.8464 296.831314 
+L 489.6576 296.831314 
+Q 497.6928 296.831314 497.6928 289.092343 
+L 497.6928 117.975086 
+Q 497.6928 110.236114 489.6576 110.236114 
+L 329.8464 110.236114 
+Q 321.8112 110.236114 321.8112 117.975086 
+L 321.8112 289.092343 
+Q 321.8112 296.831314 329.8464 296.831314 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 21.384 389.269029 
+L 168.696 389.269029 
+Q 174.0528 389.269029 174.0528 384.109714 
+L 174.0528 351.864 
+Q 174.0528 346.704686 168.696 346.704686 
+L 21.384 346.704686 
+Q 16.0272 346.704686 16.0272 351.864 
+L 16.0272 384.109714 
+Q 16.0272 389.269029 21.384 389.269029 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #fbe3e1; stroke: #d45b4f; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 229.8528 417.215314 
+L 529.3872 417.215314 
+Q 535.6368 417.215314 535.6368 411.196114 
+L 535.6368 331.226743 
+Q 535.6368 325.207543 529.3872 325.207543 
+L 229.8528 325.207543 
+Q 223.6032 325.207543 223.6032 331.226743 
+L 223.6032 411.196114 
+Q 223.6032 417.215314 229.8528 417.215314 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #ede4f5; stroke: #8158a8; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 88.344 186.336 
+L 186.552 186.336 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #1f2933"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 137.448 222.881143 
+L 137.448 149.790857 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #1f2933"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 137.448 57.353143 
+Q 137.448 82.719771 137.448 105.403118 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke: #d99a1b; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 141.048 98.203118 
+L 137.448 105.403118 
+L 133.848 98.203118 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #d99a1b; stroke: #d99a1b; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 360.648 186.336 
+L 458.856 186.336 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #1f2933"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 409.752 222.881143 
+L 409.752 149.790857 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #1f2933"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 409.752 57.353143 
+Q 409.752 82.719771 409.752 105.403118 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke: #d99a1b; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 413.352 98.203118 
+L 409.752 105.403118 
+L 406.152 98.203118 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #d99a1b; stroke: #d99a1b; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 229.856054 194.934857 
+Q 273.6 194.934857 317.343946 194.934857 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke: #5f7183; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 235.056054 197.534857 
+L 229.856054 194.934857 
+L 235.056054 192.334857 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #5f7183; stroke: #5f7183; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 312.143946 192.334857 
+L 317.343946 194.934857 
+L 312.143946 197.534857 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #5f7183; stroke: #5f7183; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 115.128 345.414857 
+Q 125.172 322.197943 134.328163 301.033282 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke-dasharray: 6,4; stroke-dashoffset: 0; stroke: #d45b4f; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 128.507698 305.924314 
+L 134.328163 301.033282 
+L 134.74871 308.624273 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #d45b4f; stroke-dasharray: 6,4; stroke-dashoffset: 0; stroke: #d45b4f; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 409.752 298.121143 
+Q 409.752 310.589486 409.752 320.598154 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke: #8158a8; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 413.152 313.798154 
+L 409.752 320.598154 
+L 406.352 313.798154 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #8158a8; stroke: #8158a8; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 202.176 298.121143 
+Q 228.96 310.589486 253.514101 322.019778 
+" clip-path="url(#pfc4372dd64)" style="fill: none; stroke: #8158a8; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 248.78423 316.067608 
+L 253.514101 322.019778 
+L 245.914443 322.232372 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #8158a8; stroke: #8158a8; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #6b4a00" x="273.6" y="37.286364" transform="rotate(-0 273.6 37.286364)">同一个天然电磁场信号（远处来的平面波，两站都能收到）</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 14.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #2f80c3" x="137.448" y="132.286878" transform="rotate(-0 137.448 132.286878)">本地测点</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 120.4848 197.084571 
+L 154.4112 197.084571 
+L 154.4112 175.587429 
+L 120.4848 175.587429 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #ffffff; stroke: #2f80c3; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 14.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #3e9a5f" x="409.752" y="132.286878" transform="rotate(-0 409.752 132.286878)">远参考站</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 392.7888 197.084571 
+L 426.7152 197.084571 
+L 426.7152 175.587429 
+L 392.7888 175.587429 
+z
+" clip-path="url(#pfc4372dd64)" style="fill: #ffffff; stroke: #3e9a5f; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="137.448" y="252.808574" transform="rotate(-0 137.448 252.808574)">E = Z·H + n</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="137.448" y="280.066383" transform="rotate(-0 137.448 280.066383)">信号 Z·H  +  本地噪声 n</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="409.752" y="252.808574" transform="rotate(-0 409.752 252.808574)">R = H′ + m</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="409.752" y="280.066383" transform="rotate(-0 409.752 280.066383)">信号 H′  +  远处噪声 m</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="273.6" y="179.789035" transform="rotate(-0 273.6 179.789035)">几公里 ～ 几十公里</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #3e9a5f" transform="translate(239.079492 216.965445)">噪声 n 与 m</text>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #3e9a5f" transform="translate(248.6 235.061148)">互不相关</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #6b1f17" transform="translate(59.04 363.085232)">附近的噪声源</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #6b1f17" transform="translate(49.27875 379.497857)">工厂、电力线……</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #d45b4f" x="144.144" y="324.934992" transform="rotate(-0 144.144 324.934992)">污染本地测点</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #3f2358" transform="translate(250.8075 356.058499)">用远参考站的磁场 R 代替本地磁场 H 做参考，</text>
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #3f2358" transform="translate(278.319219 374.653811)">交叉项里的本地噪声 n 平均后为零，</text>
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #3f2358" transform="translate(298.37 393.249124)">阻抗估计不再被本地噪声带偏</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="137.448" y="189.227602" transform="rotate(-0 137.448 189.227602)">测点</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="409.752" y="189.227602" transform="rotate(-0 409.752 189.227602)">测点</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfc4372dd64">
+   <rect x="5.76" y="5.76" width="535.68" height="421.344"/>
+  </clipPath>
+ </defs>
+</svg>

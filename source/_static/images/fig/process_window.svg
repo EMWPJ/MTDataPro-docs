@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="548.7336pt" height="222.192pt" viewBox="0 0 548.7336 222.192" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T08:45:34.247684</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 222.192 
+L 548.7336 222.192 
+L 548.7336 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 232.2324 104.24916 
+L 232.2324 38.94084 
+" clip-path="url(#p6f88b5c11f)" style="fill: none; stroke-dasharray: 8,6.4; stroke-dashoffset: 0; stroke: #8158a8; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 374.436 104.24916 
+L 374.436 38.94084 
+" clip-path="url(#p6f88b5c11f)" style="fill: none; stroke-dasharray: 8,6.4; stroke-dashoffset: 0; stroke: #8158a8; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 232.2324 183.25116 
+L 232.2324 117.94284 
+" clip-path="url(#p6f88b5c11f)" style="fill: none; stroke-dasharray: 8,6.4; stroke-dashoffset: 0; stroke: #8158a8; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 374.436 183.25116 
+L 374.436 117.94284 
+" clip-path="url(#p6f88b5c11f)" style="fill: none; stroke-dasharray: 8,6.4; stroke-dashoffset: 0; stroke: #8158a8; stroke-width: 1.6"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 234.692075 36.30744 
+Q 303.3342 36.30744 371.976325 36.30744 
+" clip-path="url(#p6f88b5c11f)" style="fill: none; stroke: #d99a1b; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 239.892075 38.90744 
+L 234.692075 36.30744 
+L 239.892075 33.70744 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #d99a1b; stroke: #d99a1b; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 366.776325 33.70744 
+L 371.976325 36.30744 
+L 366.776325 38.90744 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #d99a1b; stroke: #d99a1b; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="18.927" y="19.233404" transform="rotate(-0 18.927 19.233404)">处理时段：FFT 实际参与处理的时间段</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="18.927" y="75.037383" transform="rotate(-0 18.927 75.037383)">连续记录</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 129.5298 83.70864 
+L 527.1732 83.70864 
+L 527.1732 59.48136 
+L 129.5298 59.48136 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #f1f3f5; stroke: #aeb8c2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #6b4a00" x="303.3342" y="49.06002" transform="rotate(-0 303.3342 49.06002)">处理开始 → 处理结束</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(18.927 145.491141)">分几段采集</text>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(18.927 162.587625)">的记录</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 129.5298 162.71064 
+L 195.3648 162.71064 
+L 195.3648 138.48336 
+L 129.5298 138.48336 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #f1f3f5; stroke: #aeb8c2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 395.5032 162.71064 
+L 463.9716 162.71064 
+L 463.9716 138.48336 
+L 395.5032 138.48336 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #f1f3f5; stroke: #aeb8c2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 477.1386 162.71064 
+L 527.1732 162.71064 
+L 527.1732 138.48336 
+L 477.1386 138.48336 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #f1f3f5; stroke: #aeb8c2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 342.8352 179.779248 
+Q 342.8352 172.770622 342.8352 167.21544 
+" style="fill: none; stroke: #5f7183; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 340.5352 171.81544 
+L 342.8352 167.21544 
+L 345.1352 171.81544 
+z
+" style="fill: #5f7183; stroke: #5f7183; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #6b4a00" transform="translate(268.0852 192.970652)">与时段相交的段：整段都参与</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #6b4a00" transform="translate(268.0852 209.618699)">（哪怕时段从这段中间开始）</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 163.764 179.776506 
+Q 163.764 172.76908 163.764 167.215098 
+" style="fill: none; stroke: #5f7183; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 161.464 171.815098 
+L 163.764 167.215098 
+L 166.064 171.815098 
+z
+" style="fill: #5f7183; stroke: #5f7183; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #5f7183" x="163.764" y="192.970652" transform="rotate(-0 163.764 192.970652)">不相交的段：不参与</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 232.2324 83.70864 
+L 374.436 83.70864 
+L 374.436 59.48136 
+L 232.2324 59.48136 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #fdf1d6; stroke: #d99a1b; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 216.432 162.71064 
+L 284.9004 162.71064 
+L 284.9004 138.48336 
+L 216.432 138.48336 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #fdf1d6; stroke: #d99a1b; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 305.9676 162.71064 
+L 374.436 162.71064 
+L 374.436 138.48336 
+L 305.9676 138.48336 
+z
+" clip-path="url(#p6f88b5c11f)" style="fill: #fdf1d6; stroke: #d99a1b; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #6b4a00" x="303.3342" y="74.761992" transform="rotate(-0 303.3342 74.761992)">FFT 只用这一段</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6f88b5c11f">
+   <rect x="5.76" y="5.76" width="537.2136" height="210.672"/>
+  </clipPath>
+ </defs>
+</svg>

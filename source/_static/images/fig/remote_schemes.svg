@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="621.773403pt" height="327.528pt" viewBox="0 0 621.773403 327.528" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T08:45:35.238364</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 327.528 
+L 621.773403 327.528 
+L 621.773403 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 90.0288 308.601 
+L 107.93592 308.601 
+L 107.93592 294.90732 
+L 90.0288 294.90732 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 213.7986 308.601 
+L 231.70572 308.601 
+L 231.70572 294.90732 
+L 213.7986 294.90732 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #fdf1d6; stroke: #d99a1b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 337.5684 308.601 
+L 355.47552 308.601 
+L 355.47552 294.90732 
+L 337.5684 294.90732 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #e3eaf9; stroke: #1f4fbf; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 257.721854 65.0115 
+Q 300.7008 65.0115 343.679746 65.0115 
+" clip-path="url(#p1f01e2614c)" style="fill: none; stroke: #5f7183; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 262.921854 67.6115 
+L 257.721854 65.0115 
+L 262.921854 62.4115 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #5f7183; stroke: #5f7183; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 338.479746 62.4115 
+L 343.679746 65.0115 
+L 338.479746 67.6115 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #5f7183; stroke: #5f7183; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="18.927" y="19.233404" transform="rotate(-0 18.927 19.233404)">远参考方案：每种方案用哪里的信号做参考</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 26.8272 101.61576 
+L 242.766 101.61576 
+Q 249.08616 101.61576 249.08616 95.2956 
+L 249.08616 34.7274 
+Q 249.08616 28.40724 242.766 28.40724 
+L 26.8272 28.40724 
+Q 20.50704 28.40724 20.50704 34.7274 
+L 20.50704 95.2956 
+Q 20.50704 101.61576 26.8272 101.61576 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #eaf2fb; stroke: #2f80c3; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 358.6356 101.61576 
+L 574.5744 101.61576 
+Q 580.89456 101.61576 580.89456 95.2956 
+L 580.89456 34.7274 
+Q 580.89456 28.40724 574.5744 28.40724 
+L 358.6356 28.40724 
+Q 352.31544 28.40724 352.31544 34.7274 
+L 352.31544 95.2956 
+Q 352.31544 101.61576 358.6356 101.61576 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(253.445487 43.281963)">几公里 ～ 几十公里</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(278.7008 58.326869)">时间同步</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="128.2131" y="115.888778" transform="rotate(-0 128.2131 115.888778)">本地 E</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="204.5817" y="115.888778" transform="rotate(-0 204.5817 115.888778)">本地 H</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="280.9503" y="115.888778" transform="rotate(-0 280.9503 115.888778)">远站 E</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="357.3189" y="115.888778" transform="rotate(-0 357.3189 115.888778)">远站 H</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: end; fill: #1f2933" x="79.4952" y="138.376678" transform="rotate(-0 79.4952 138.376678)">LE</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 92.13552 143.22348 
+L 164.29068 143.22348 
+L 164.29068 126.36972 
+L 92.13552 126.36972 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 168.50412 143.22348 
+L 240.65928 143.22348 
+L 240.65928 126.36972 
+L 168.50412 126.36972 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 244.87272 143.22348 
+L 317.02788 143.22348 
+L 317.02788 126.36972 
+L 244.87272 126.36972 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 321.24132 143.22348 
+L 393.39648 143.22348 
+L 393.39648 126.36972 
+L 321.24132 126.36972 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #5f7183" x="408.6702" y="137.963592" transform="rotate(-0 408.6702 137.963592)">本地电场</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: end; fill: #1f2933" x="79.4952" y="159.443878" transform="rotate(-0 79.4952 159.443878)">LH</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 92.13552 164.29068 
+L 164.29068 164.29068 
+L 164.29068 147.43692 
+L 92.13552 147.43692 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 168.50412 164.29068 
+L 240.65928 164.29068 
+L 240.65928 147.43692 
+L 168.50412 147.43692 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 244.87272 164.29068 
+L 317.02788 164.29068 
+L 317.02788 147.43692 
+L 244.87272 147.43692 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 321.24132 164.29068 
+L 393.39648 164.29068 
+L 393.39648 147.43692 
+L 321.24132 147.43692 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #5f7183" x="408.6702" y="159.030792" transform="rotate(-0 408.6702 159.030792)">本地磁场</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: end; fill: #1f2933" x="79.4952" y="180.511078" transform="rotate(-0 79.4952 180.511078)">LEH</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 92.13552 185.35788 
+L 164.29068 185.35788 
+L 164.29068 168.50412 
+L 92.13552 168.50412 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 168.50412 185.35788 
+L 240.65928 185.35788 
+L 240.65928 168.50412 
+L 168.50412 168.50412 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 244.87272 185.35788 
+L 317.02788 185.35788 
+L 317.02788 168.50412 
+L 244.87272 168.50412 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 321.24132 185.35788 
+L 393.39648 185.35788 
+L 393.39648 168.50412 
+L 321.24132 168.50412 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #5f7183" x="408.6702" y="180.097992" transform="rotate(-0 408.6702 180.097992)">本地电场 + 本地磁场</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: end; fill: #1f2933" x="79.4952" y="201.578278" transform="rotate(-0 79.4952 201.578278)">RE</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 92.13552 206.42508 
+L 164.29068 206.42508 
+L 164.29068 189.57132 
+L 92.13552 189.57132 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 168.50412 206.42508 
+L 240.65928 206.42508 
+L 240.65928 189.57132 
+L 168.50412 189.57132 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 244.87272 206.42508 
+L 317.02788 206.42508 
+L 317.02788 189.57132 
+L 244.87272 189.57132 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 321.24132 206.42508 
+L 393.39648 206.42508 
+L 393.39648 189.57132 
+L 321.24132 189.57132 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #5f7183" x="408.6702" y="201.165192" transform="rotate(-0 408.6702 201.165192)">远站电场</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: end; fill: #145a32" x="79.4952" y="222.645478" transform="rotate(-0 79.4952 222.645478)">RH</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 92.13552 227.49228 
+L 164.29068 227.49228 
+L 164.29068 210.63852 
+L 92.13552 210.63852 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 168.50412 227.49228 
+L 240.65928 227.49228 
+L 240.65928 210.63852 
+L 168.50412 210.63852 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 244.87272 227.49228 
+L 317.02788 227.49228 
+L 317.02788 210.63852 
+L 244.87272 210.63852 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 321.24132 227.49228 
+L 393.39648 227.49228 
+L 393.39648 210.63852 
+L 321.24132 210.63852 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ddf2e3; stroke: #3e9a5f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #145a32" x="408.6702" y="222.232392" transform="rotate(-0 408.6702 222.232392)">远站磁场（默认）</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: end; fill: #1f2933" x="79.4952" y="243.712678" transform="rotate(-0 79.4952 243.712678)">REH</text>
+   </g>
+   <g id="patch_28">
+    <path d="M 92.13552 248.55948 
+L 164.29068 248.55948 
+L 164.29068 231.70572 
+L 92.13552 231.70572 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 168.50412 248.55948 
+L 240.65928 248.55948 
+L 240.65928 231.70572 
+L 168.50412 231.70572 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 244.87272 248.55948 
+L 317.02788 248.55948 
+L 317.02788 231.70572 
+L 244.87272 231.70572 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #fdf1d6; stroke: #d99a1b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 321.24132 248.55948 
+L 393.39648 248.55948 
+L 393.39648 231.70572 
+L 321.24132 231.70572 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #e3eaf9; stroke: #1f4fbf; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #5f7183" x="408.6702" y="243.299592" transform="rotate(-0 408.6702 243.299592)">50 Hz 以上：远站电场；以下：远站磁场</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: end; fill: #1f2933" x="79.4952" y="264.779878" transform="rotate(-0 79.4952 264.779878)">RELH</text>
+   </g>
+   <g id="patch_32">
+    <path d="M 92.13552 269.62668 
+L 164.29068 269.62668 
+L 164.29068 252.77292 
+L 92.13552 252.77292 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 168.50412 269.62668 
+L 240.65928 269.62668 
+L 240.65928 252.77292 
+L 168.50412 252.77292 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #e3eaf9; stroke: #1f4fbf; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 244.87272 269.62668 
+L 317.02788 269.62668 
+L 317.02788 252.77292 
+L 244.87272 252.77292 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #fdf1d6; stroke: #d99a1b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 321.24132 269.62668 
+L 393.39648 269.62668 
+L 393.39648 252.77292 
+L 321.24132 252.77292 
+z
+" clip-path="url(#p1f01e2614c)" style="fill: #ffffff; stroke: #d5dce3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #5f7183" x="408.6702" y="264.366792" transform="rotate(-0 408.6702 264.366792)">50 Hz 以上：远站电场；以下：本地磁场</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="113.7294" y="304.921152" transform="rotate(-0 113.7294 304.921152)">全部频率</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="237.4992" y="304.921152" transform="rotate(-0 237.4992 304.921152)">仅 50 Hz 及以上</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="361.269" y="304.921152" transform="rotate(-0 361.269 304.921152)">仅 50 Hz 以下</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(111.7966 50.857516)">本地测点</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(82.264959 68.112008)">Ex、Ey（本地电场）</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(79.693631 85.432984)">Hx、Hy（本地磁场）</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(443.605 50.757789)">远参考站</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(411.137266 68.112008)">E′x、E′y（远站电场）</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #1f2933" transform="translate(408.565937 85.532711)">H′x、H′y（远站磁场）</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1f01e2614c">
+   <rect x="5.76" y="5.76" width="589.8816" height="316.008"/>
+  </clipPath>
+ </defs>
+</svg>

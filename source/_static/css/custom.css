@@ -47,34 +47,34 @@
     margin: 1em 0;
 }
 
+/* 主题默认让单元格不换行(窄屏横向滚动), 说明书的表格文字较长, 改为自动换行以适应正文宽度。
+   表格外层由主题脚本包一层 .wy-table-responsive, 未包到的表格按 .docutils 再兜一次。 */
+.wy-table-responsive table td,
+.wy-table-responsive table th,
+.rst-content table.docutils thead,
+.rst-content table.docutils td,
+.rst-content table.docutils th {
+    white-space: normal;
+}
+
 .wy-table-responsive th {
     background-color: #2980B9;
     color: white;
 }
 
-/* 提示框样式 */
-.admonition-note {
-    border-left-color: #3498db;
+/* 提示框: 注意(橙)、提示(绿)、说明(蓝)沿用主题配色; “本章要点”框用站点主色, 放在每章开头 */
+.wy-body-for-nav .rst-content div.admonition.keypoints {
+    background: #eef5fb;
+    border: 1px solid #c9ddf0;
+    border-left: 4px solid #2980B9;
 }
 
-.admonition-note .admonition-title {
-    background-color: #3498db;
+.wy-body-for-nav .rst-content .keypoints .admonition-title {
+    background: #2980B9;
 }
 
-.admonition-warning {
-    border-left-color: #f39c12;
-}
-
-.admonition-warning .admonition-title {
-    background-color: #f39c12;
-}
-
-.admonition-tip {
-    border-left-color: #27ae60;
-}
-
-.admonition-tip .admonition-title {
-    background-color: #27ae60;
+.wy-body-for-nav .rst-content div.admonition.keypoints ul {
+    margin-bottom: 0;
 }
 
 /* 侧边栏样式 */
@@ -95,7 +95,9 @@ footer {
     margin-top: 2em;
 }
 
-/* Mermaid 流程图样式 - 自适应容器宽度 */
+/* Mermaid 流程图样式。宽度由 mermaid 自己控制: svg 的 width 是 100%, 同时带着图形自然宽度的 max-width,
+   所以图最大不超过自身大小, 正文更窄时再缩小。这里不要给 svg 写 max-width: 100% !important ——
+   那会盖掉自然宽度上限, 竖向流程图被拉满正文后字号变得非常大。 */
 pre.mermaid {
     display: block;
     width: 100%;
@@ -112,8 +114,6 @@ pre.mermaid {
 pre.mermaid > svg {
     height: auto !important;
     max-height: none !important;
-    width: 100% !important;
-    max-width: 100% !important;
 }
 
 /* Mermaid SVG text - 匹配正文 16px 字号，避免尺寸计算不匹配 */

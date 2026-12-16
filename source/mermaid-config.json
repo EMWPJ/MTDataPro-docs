@@ -1,0 +1,30 @@
+{
+  "theme": "base",
+  "fontFamily": "\"Microsoft YaHei\", \"PingFang SC\", \"Noto Sans SC\", \"Segoe UI\", sans-serif",
+  "themeVariables": {
+    "fontFamily": "\"Microsoft YaHei\", \"PingFang SC\", \"Noto Sans SC\", \"Segoe UI\", sans-serif",
+    "fontSize": "16px",
+    "primaryColor": "#EAF2FB",
+    "primaryTextColor": "#1F3A5F",
+    "primaryBorderColor": "#5B8DBE",
+    "lineColor": "#5F7183",
+    "secondaryColor": "#FDF3E1",
+    "tertiaryColor": "#F6F8FA",
+    "clusterBkg": "#F6F8FA",
+    "clusterBorder": "#C3CDD8",
+    "titleColor": "#1F3A5F",
+    "edgeLabelBackground": "#FFFFFF",
+    "textColor": "#1F2933",
+    "nodeBorder": "#5B8DBE",
+    "mainBkg": "#EAF2FB"
+  },
+  "flowchart": {
+    "curve": "linear",
+    "htmlLabels": true,
+    "nodeSpacing": 34,
+    "rankSpacing": 46,
+    "useMaxWidth": true,
+    "wrappingWidth": 420
+  },
+  "themeCSS": ".node.start > rect.label-container,.node.start > polygon.label-container,.node.start > path.label-container,.node.start > circle.label-container{fill:#DCEEF8 !important;stroke:#2F80C3 !important;stroke-width:1.8px !important;}\n.node.start span,.node.start .nodeLabel p{color:#12395E !important;fill:#12395E !important;}\n.node.key > rect.label-container,.node.key > polygon.label-container,.node.key > path.label-container,.node.key > circle.label-container{fill:#DDF2E3 !important;stroke:#3E9A5F !important;stroke-width:1.8px !important;}\n.node.key span,.node.key .nodeLabel p{color:#145A32 !important;fill:#145A32 !important;}\n.node.decide > rect.label-container,.node.decide > polygon.label-container,.node.decide > path.label-container{fill:#FDF1D6 !important;stroke:#D99A1B !important;stroke-width:1.4px !important;}\n.node.decide span,.node.decide .nodeLabel p{color:#6B4A00 !important;fill:#6B4A00 !important;}\n.node.result > rect.label-container,.node.result > polygon.label-container,.node.result > path.label-container,.node.result > circle.label-container{fill:#EDE4F5 !important;stroke:#8158A8 !important;stroke-width:1.8px !important;}\n.node.result span,.node.result .nodeLabel p{color:#3F2358 !important;fill:#3F2358 !important;}\n.node.warn > rect.label-container,.node.warn > polygon.label-container,.node.warn > path.label-container{fill:#FBE3E1 !important;stroke:#D45B4F !important;stroke-width:1.4px !important;}\n.node.warn span,.node.warn .nodeLabel p{color:#6B1F17 !important;fill:#6B1F17 !important;}\n.node.ui > rect.label-container,.node.ui > polygon.label-container,.node.ui > path.label-container{fill:#FFFFFF !important;stroke:#7A8A99 !important;stroke-width:1.3px !important;stroke-dasharray:5 4 !important;}\n.node.ui span,.node.ui .nodeLabel p{color:#33414E !important;fill:#33414E !important;}\n.node.sub > rect.label-container,.node.sub > polygon.label-container,.node.sub > path.label-container{fill:#F1F3F5 !important;stroke:#AEB8C2 !important;stroke-width:1px !important;}\n.node.sub span,.node.sub .nodeLabel p{color:#4A5560 !important;fill:#4A5560 !important;}\n.edgeLabel rect,.edgeLabel polygon{fill:#FFFFFF !important;opacity:1 !important;}\n.labelBkg{background-color:rgba(255,255,255,0.95) !important;}\n.edgePath .path,.flowchart-link{stroke-width:1.6px !important;}\n.edgeLabel span,.edgeLabel p{color:#33414E !important;font-size:14px !important;}\n.cluster-label span,.cluster-label p{font-weight:bold !important;color:#1F3A5F !important;fill:#1F3A5F !important;font-size:15px !important;}\n.marker{fill:#5F7183 !important;stroke:#5F7183 !important;}\n.nodeLabel small{font-size:13px !important;color:#6B7A8A !important;fill:#6B7A8A !important;}"
+}

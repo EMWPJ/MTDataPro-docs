@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="507.136pt" height="499.392pt" viewBox="0 0 507.136 499.392" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T00:53:53.031972</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 499.392 
+L 507.136 499.392 
+L 507.136 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 238.08 350.368 
+C 280.181523 350.368 320.564344 333.640888 350.334616 303.870616 
+C 380.104888 274.100344 396.832 233.717523 396.832 191.616 
+C 396.832 149.514477 380.104888 109.131656 350.334616 79.361384 
+C 320.564344 49.591112 280.181523 32.864 238.08 32.864 
+C 195.978477 32.864 155.595656 49.591112 125.825384 79.361384 
+C 96.055112 109.131656 79.328 149.514477 79.328 191.616 
+C 79.328 233.717523 96.055112 274.100344 125.825384 303.870616 
+C 155.595656 333.640888 195.978477 350.368 238.08 350.368 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #fcfdfe; stroke: #f1f3f5; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 238.08 315.52 
+L 238.08 67.712 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke-dasharray: 6.5,5.2; stroke-dashoffset: 0; stroke: #1f2933; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 114.176 191.616 
+L 361.984 191.616 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke-dasharray: 6.5,5.2; stroke-dashoffset: 0; stroke: #1f2933; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 238.08 191.616 
+L 238.08 67.712 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke: #5f7183; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 238.08 191.616 
+L 238.08 315.52 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke: #5f7183; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 238.08 191.616 
+L 361.984 191.616 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke: #5f7183; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 238.08 191.616 
+L 114.176 191.616 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke: #5f7183; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 214.0736 203.232 
+L 79.328 342.624 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke-dasharray: 2.8,2.8; stroke-dashoffset: 0; stroke: #5f7183; stroke-width: 1.4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 466.528 152.896 
+Q 466.528 125.792 466.528 100.924068 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke: #1f2933; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 462.528 108.924068 
+L 466.528 100.924068 
+L 470.528 108.924068 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #1f2933; stroke: #1f2933; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 423.936 152.896 
+Q 445.232 152.896 464.291932 152.896 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke: #1f2933; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 456.291932 148.896 
+L 464.291932 152.896 
+L 456.291932 156.896 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #1f2933; stroke: #1f2933; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #5f7183" x="13.504" y="21.1605" transform="rotate(-0 13.504 21.1605)">俯视图。本手册约定 X 为南北方向、Y 为东西方向</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 217.9456 204.0064 
+L 258.2144 204.0064 
+Q 262.8608 204.0064 262.8608 199.36 
+L 262.8608 183.872 
+Q 262.8608 179.2256 258.2144 179.2256 
+L 217.9456 179.2256 
+Q 213.2992 179.2256 213.2992 183.872 
+L 213.2992 199.36 
+Q 213.2992 204.0064 217.9456 204.0064 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #eaf2fb; stroke: #2f80c3; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="251.632" y="69.218383" transform="rotate(-0 251.632 69.218383)">Ex 电极（北）</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="251.632" y="320.898383" transform="rotate(-0 251.632 320.898383)">Ex 电极（南）</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: end; fill: #1f2933" x="102.56" y="193.263008" transform="rotate(-0 102.56 193.263008)">Ey 电极（西）</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="373.6" y="193.317695" transform="rotate(-0 373.6 193.317695)">Ey 电极（东）</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="170.32" y="151.724578" transform="rotate(-0 170.32 151.724578)">Hx 磁探头</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="331.008" y="243.641977" transform="rotate(-0 331.008 243.641977)">Hy 磁探头</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="332.944" y="148.594383" transform="rotate(-0 332.944 148.594383)">Hz 磁探头</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="466.528" y="87.587984" transform="rotate(-0 466.528 87.587984)">北（X）</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="445.232" y="175.303562" transform="rotate(-0 445.232 175.303562)">东（Y）</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 17.376 384.0544 
+L 141.28 384.0544 
+Q 145.9264 384.0544 145.9264 379.408 
+L 145.9264 348.432 
+Q 145.9264 343.7856 141.28 343.7856 
+L 17.376 343.7856 
+Q 12.7296 343.7856 12.7296 348.432 
+L 12.7296 379.408 
+Q 12.7296 384.0544 17.376 384.0544 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #ffffff; stroke: #5f7183; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #5f7183" transform="translate(102.307546 301.454842) rotate(-322)">电缆</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 17.376 490.5344 
+L 497.504 490.5344 
+Q 502.1504 490.5344 502.1504 485.888 
+L 502.1504 414.256 
+Q 502.1504 409.6096 497.504 409.6096 
+L 17.376 409.6096 
+Q 12.7296 409.6096 12.7296 414.256 
+L 12.7296 485.888 
+Q 12.7296 490.5344 17.376 490.5344 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #ffffff; stroke: #f1f3f5; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #2f80c3" x="25.12" y="439.708236" transform="rotate(-0 25.12 439.708236)">Ex、Ey</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="79.328" y="439.818588" transform="rotate(-0 79.328 439.818588)">电场。相邻两个电极之间的电压 ÷ 电极距；Ex 沿南北向，Ey 沿东西向</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #3e9a5f" x="25.12" y="459.068236" transform="rotate(-0 25.12 459.068236)">Hx、Hy</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="79.328" y="459.190775" transform="rotate(-0 79.328 459.190775)">水平磁场探头，Hx 沿南北向、Hy 沿东西向放置</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #3e9a5f" x="25.12" y="478.488783" transform="rotate(-0 25.12 478.488783)">Hz</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: start; fill: #1f2933" x="79.328" y="478.351088" transform="rotate(-0 79.328 478.351088)">垂直地面的磁场探头（圆点表示垂直纸面向外）</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1f2933" x="238.08" y="194.782992" transform="rotate(-0 238.08 194.782992)">采集盒</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #5f7183" transform="translate(44.828 358.762969)">记录仪、电池</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', 'Noto Sans SC', 'SimHei', 'DejaVu Sans'; fill: #5f7183" transform="translate(27.578 375.411016)">放在远离测点的地方</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 238.08 73.52 
+C 239.6203 73.52 241.09772 72.908032 242.186876 71.818876 
+C 243.276032 70.72972 243.888 69.2523 243.888 67.712 
+C 243.888 66.1717 243.276032 64.69428 242.186876 63.605124 
+C 241.09772 62.515968 239.6203 61.904 238.08 61.904 
+C 236.5397 61.904 235.06228 62.515968 233.973124 63.605124 
+C 232.883968 64.69428 232.272 66.1717 232.272 67.712 
+C 232.272 69.2523 232.883968 70.72972 233.973124 71.818876 
+C 235.06228 72.908032 236.5397 73.52 238.08 73.52 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #1f2933; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 238.08 321.328 
+C 239.6203 321.328 241.09772 320.716032 242.186876 319.626876 
+C 243.276032 318.53772 243.888 317.0603 243.888 315.52 
+C 243.888 313.9797 243.276032 312.50228 242.186876 311.413124 
+C 241.09772 310.323968 239.6203 309.712 238.08 309.712 
+C 236.5397 309.712 235.06228 310.323968 233.973124 311.413124 
+C 232.883968 312.50228 232.272 313.9797 232.272 315.52 
+C 232.272 317.0603 232.883968 318.53772 233.973124 319.626876 
+C 235.06228 320.716032 236.5397 321.328 238.08 321.328 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #1f2933; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 361.984 197.424 
+C 363.5243 197.424 365.00172 196.812032 366.090876 195.722876 
+C 367.180032 194.63372 367.792 193.1563 367.792 191.616 
+C 367.792 190.0757 367.180032 188.59828 366.090876 187.509124 
+C 365.00172 186.419968 363.5243 185.808 361.984 185.808 
+C 360.4437 185.808 358.96628 186.419968 357.877124 187.509124 
+C 356.787968 188.59828 356.176 190.0757 356.176 191.616 
+C 356.176 193.1563 356.787968 194.63372 357.877124 195.722876 
+C 358.96628 196.812032 360.4437 197.424 361.984 197.424 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #1f2933; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 114.176 197.424 
+C 115.7163 197.424 117.19372 196.812032 118.282876 195.722876 
+C 119.372032 194.63372 119.984 193.1563 119.984 191.616 
+C 119.984 190.0757 119.372032 188.59828 118.282876 187.509124 
+C 117.19372 186.419968 115.7163 185.808 114.176 185.808 
+C 112.6357 185.808 111.15828 186.419968 110.069124 187.509124 
+C 108.979968 188.59828 108.368 190.0757 108.368 191.616 
+C 108.368 193.1563 108.979968 194.63372 110.069124 195.722876 
+C 111.15828 196.812032 112.6357 197.424 114.176 197.424 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #1f2933; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 170.32 218.654301 
+Q 170.32 193.550093 170.32 174.036055 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke: #3e9a5f; stroke-width: 5; stroke-linecap: round"/>
+    <path d="M 166.72 181.236055 
+L 170.32 174.036055 
+L 173.92 181.236055 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #3e9a5f; stroke: #3e9a5f; stroke-width: 5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 269.121699 240.016 
+Q 294.225907 240.016 313.739945 240.016 
+" clip-path="url(#pf3f56357ea)" style="fill: none; stroke: #3e9a5f; stroke-width: 5; stroke-linecap: round"/>
+    <path d="M 306.539945 236.416 
+L 313.739945 240.016 
+L 306.539945 243.616 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #3e9a5f; stroke: #3e9a5f; stroke-width: 5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 319.392 154.4448 
+C 321.856479 154.4448 324.220352 153.465652 325.963002 151.723002 
+C 327.705652 149.980352 328.6848 147.616479 328.6848 145.152 
+C 328.6848 142.687521 327.705652 140.323648 325.963002 138.580998 
+C 324.220352 136.838348 321.856479 135.8592 319.392 135.8592 
+C 316.927521 135.8592 314.563648 136.838348 312.820998 138.580998 
+C 311.078348 140.323648 310.0992 142.687521 310.0992 145.152 
+C 310.0992 147.616479 311.078348 149.980352 312.820998 151.723002 
+C 314.563648 153.465652 316.927521 154.4448 319.392 154.4448 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #ffffff; stroke: #3e9a5f; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 319.392 148.2496 
+C 320.213493 148.2496 321.001451 147.923217 321.582334 147.342334 
+C 322.163217 146.761451 322.4896 145.973493 322.4896 145.152 
+C 322.4896 144.330507 322.163217 143.542549 321.582334 142.961666 
+C 321.001451 142.380783 320.213493 142.0544 319.392 142.0544 
+C 318.570507 142.0544 317.782549 142.380783 317.201666 142.961666 
+C 316.620783 143.542549 316.2944 144.330507 316.2944 145.152 
+C 316.2944 145.973493 316.620783 146.761451 317.201666 147.342334 
+C 317.782549 147.923217 318.570507 148.2496 319.392 148.2496 
+z
+" clip-path="url(#pf3f56357ea)" style="fill: #3e9a5f; stroke: #3e9a5f; stroke-linejoin: miter"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf3f56357ea">
+   <rect x="5.76" y="5.76" width="495.616" height="487.872"/>
+  </clipPath>
+ </defs>
+</svg>

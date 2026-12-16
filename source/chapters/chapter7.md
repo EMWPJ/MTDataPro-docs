@@ -1,487 +1,246 @@
-# 结果输出与可视化
+﻿# 结果输出与可视化
 
-本章介绍MTDP中数据处理结果的查看、导出和可视化功能。
+```{admonition} 本章要点
+:class: keypoints
+- 导出 EDI 用的是“**设为结果**”的那个处理版本：处理完先在 Edit Spectrum 里设为结果，再点 **Save All**。
+- 反演用的成果是 **Export EDI → Impedance**：单测点在测点上右键，批量在分组、工区或工程上右键。
+- 批量导出时会问要不要跳过标记为“不合格”的测点。数据质量等级由处理人员自己标记。
+- 出图用 **Tools → Batch Plot**；多测点对比用 **Tools → Multi-Site Curve Comparison**。
+- KML / KMZ 导出和地图显示都依赖测点坐标，坐标要先设置正确。
+```
 
----
+本章介绍处理结果的查看、导出和成图。
 
-## 数据图表查看
+## 查看曲线
 
-### 视电阻率/相位曲线
+### 单测点曲线
 
-1. 在工程树中**单击**要查看的测点
-2. 切换到 **ViewTab → Curve** 选项卡
-3. 查看视电阻率（ρa）和相位（φ）曲线
+1. 在工程树里**单击**要查看的测点。
+2. 切换到 **ViewTab → Curve**。这里显示的是“设为结果”的那个版本的视电阻率（ρa）和相位（φ）曲线。
 
 **常用显示选项：**
-- 切换 XY/YX 分量
-- 显示/隐藏误差棒（**Advanced... → Display Settings** 中勾选 ErrorBar）
-- 鼠标滚轮缩放、左键拖动平移
+
+- 切换 X·Y / Y·X 分量
+- 显示 / 隐藏误差棒（Curve 视图有自己的 **ErrorBar** 复选框，默认勾选；与 Edit Spectrum 里的设置互不影响）
+- 鼠标滚轮缩放，左键拖动平移
 
 ### 多测点曲线对比
 
-1. 选择菜单 **Tools → 多测点曲线对比**
-2. 在对话框中从**整个工程**的测点列表里勾选要对比的测点
-3. 多条曲线叠加显示在同一图表中
+![工具 → 多测点曲线对比：勾选测点后叠加显示多条曲线](../_static/images/shots/ch7_08_compare.png)
 
-> 日常单测点查看在 **ViewTab → Curve** 中完成；跨测点对比使用 **Tools → 多测点曲线对比**。
+1. 选择菜单 **Tools → Multi-Site Curve Comparison**（多测点曲线对比）。
+2. 在对话框里从**整个工程**的测点列表中勾选要对比的测点。
+3. 多条曲线叠加显示在同一张图上。对话框里的 **Export Data** 导出 CSV，**Export Image** 导出 PNG。
 
----
+## 导出 EDI
 
-## EDI 格式导出
+![测点右键 → 导出 EDI](../_static/images/shots/ch7_05_edi_menu.png)
 
-导出前请确认：测点已完成 **FFT Process**，并在 **Edit Spectrum** 中完成筛选与估计。
+### 导出的是哪一版
 
-```mermaid
-graph TB
-    A[完成 FFT + Edit Spectrum] --> B{导出层级}
-    B --> C[测点右键 Export EDI]
-    B --> D[测段右键 Export EDIs]
-    B --> E[工区右键 Export EDI]
-    C --> F[选择格式并保存]
-    D --> F
-    E --> F
-```
+导出 EDI 用的是测点“**设为结果**”的处理版本。测点做过多次处理时，先在 Edit Spectrum 的 Edit List 里右键要导出的版本 → **设为结果（Set As Result）**，再点 **Save All**，否则导出的是之前设为结果的那一版。
 
-![EDI 导出入口示意](../_static/images/edi_export_flow.png)
+用远参考处理的测点，Impedance EDI 的 `>INFO` 段会自动写入 **REMOTEREF** 行（远参考站名及其实测坐标），供下游软件追溯。
 
-### 支持的 EDI 格式
+### 四种格式
 
-| 子菜单 | 含义 | 典型用途 |
+| 子菜单 | 内容 | 用途 |
 |:---|:---|:---|
-| **Impedance** | 阻抗张量 EDI（ZTEDI） | 反演软件最常用 |
-| **Spectrum** | 频谱数据 EDI（SpeEDI） | 含功率谱等信息 |
-| **MTpy Format** | MTpy 兼容格式 | Python MTpy 处理 |
-| **PLT** | 含视电阻率/相位段 | 绘图软件直接读取 |
+| **Impedance** | 阻抗张量（ZTEDI） | **反演软件最常用** |
+| **Spectrum** | 频谱数据（SpeEDI） | 需要功率谱等信息时 |
+| **MTpy Format** | MTpy 兼容格式 | Python 的 MTpy 工具 |
+| **PLT** | 视电阻率 / 相位数据段 | 绘图软件直接读取 |
 
 ### 单测点导出
 
-1. 右键测点 → **Export EDI**
-2. 选择 **Impedance** / **Spectrum** / **MTpy Format** / **PLT**
-3. 在文件对话框中指定保存路径与文件名
+![导出 EDI：确认文件名和保存位置](../_static/images/shots/ch7_04_edi_impedance.png)
 
-> 单测点导出不弹出 **Data Quality** 筛选框；批量导出（测段/工区/工程）才会询问。
+1. 右键测点 → **Export EDI**，选一种格式。
+2. 在文件对话框里指定保存路径和文件名（默认文件名就是测点名）。
 
-### 测段批量导出
+单测点导出不询问数据质量，直接导出。
 
-1. 右键测段 → **Export EDIs**
-2. 选择导出格式（Impedance、Spectrum、MTpy Format、PLT）
-3. 选择输出目录
-4. 弹出确认框时选择导出范围：
-   - **是** — 仅导出 **Data Quality** 为 Perfect / Good / Well / Qualified 的测点（等级 0–3）
-   - **否** — 仅导出 **Unqualified**（等级 4）的测点
+### 批量导出
 
-系统为每个符合条件的测点生成一个 EDI 文件。
+右键**分组 → Export EDIs**（可选四种格式），或右键**工区 / 工程 → Export EDI**（固定 Impedance 格式），选择输出目录后弹出数据质量确认框：
 
-### 工区/工程级导出
+- 选**是**：导出除“不合格”以外的测点。
+- 选**否**：只导出标记为“不合格”的测点。
 
-批量 EDI 导出（测段 **Export EDIs**、工区/工程 **Export EDI**）均会弹出 **Data Quality** 确认框：**是** = 等级 0–3，**否** = 等级 4（Unqualified）。
+```mermaid
+flowchart TD
+    A["Edit List 里右键要采用的版本<br/>设为结果"] --> C["Export EDI → Impedance"]
+    C --> D{"批量导出？"}
+    D -- "否：单个测点" --> F[".edi 文件"]
+    D -- "是" --> E{"数据质量确认框"}
+    E -- "是：导出除“不合格”外的测点" --> F
+    E -- "否：只导出“不合格”的测点" --> F
+    class A start
+    class F result
+```
 
-| 层级 | 菜单 | 输出结构 |
+| 右键对象 | 菜单 | 输出 |
 |:---|:---|:---|
-| 测段 | **Export EDIs** → Impedance 等 | `{输出目录}/{测点名}.EDI` |
-| 工区 | **Export EDI** | `{输出目录}/{测点名}.EDI`（工区内全部测段；**不同测段同名测点会互相覆盖**） |
-| 工程 | **Export EDI** | `{输出目录}/{工区名}/{测段名}/{测点名}.EDI` |
-| 工程 | **Export EDI (Flat)** | `{输出目录}/{工区名}-{测段名}-{测点名}.EDI`（同一目录扁平存放） |
+| 分组 | **Export EDIs** → Impedance / Spectrum / MTpy Format / PLT | `{输出目录}/{测点名}.EDI` 或 `.PLT` |
+| 工区 | **Export EDI** | `{输出目录}/{测点名}.EDI`，工区内全部分组 |
+| 工程 | **Export EDI** | `{输出目录}/{工区名}/{分组名}/{测点名}.EDI` |
+| 工程 | **Export EDI (Flat)** | `{输出目录}/{工区名}-{分组名}-{测点名}.EDI` |
+
+```{admonition} 注意：同名测点会互相覆盖
+:class: warning
+工区级导出把所有测点放进同一个目录，**不同分组里的同名测点会互相覆盖**。分组里有同名测点时，用工程级的 **Export EDI**（分层目录）或 **Export EDI (Flat)**（文件名带工区和分组名）。
+```
+
+还没有 FC 的测点会被跳过。
 
 ### 导出前检查
 
-| 检查项 | 建议 |
+| 检查项 | 确认 |
 |:---|:---|
-| FFT 状态 | 测点已完成 FFT Process |
-| 数据质量 | 相干度 > 0.7 再导出反演用结果 |
-| 测点坐标 | HEAD 段经纬度已在测点属性中设置 |
-| 磁盘空间 | 约 0.5–2 MB / 测点 |
+| 处理版本 | 要导出的版本已经**设为结果** |
+| 保存 | 已经点过 **Save All** |
+| FC | 测点已完成 FFT（没有 FC 的测点会被跳过） |
+| 坐标 | 测点属性里的经纬度已经填写 |
+| 数据质量 | 不想导出的测点已经标为“不合格” |
 
-### 其他导出
+EDI 文件的段结构见[附录 C](../appendices/appendixC.md)。
 
-| 菜单 | 功能 |
+## 批量成图
+
+**入口**：**Tools → Batch Plot...**（需先打开工程）。按测点批量输出可以直接用于报告的 ρ/φ 四面板图件，导出 PNG / BMP / TIF / SVG 时**不需要浏览器**。
+
+### 窗口布局
+
+![批量成图：在左侧勾选并选中测点，中间区域即显示图件预览](../_static/images/shots/ch7_01_batchplot_main.png)
+
+| 区域 | 说明 |
 |:---|:---|
-| **Export Paint Data** | 导出绘图用参数数据（测点/测段/工区） |
-| **Export Sites Info** | 测点信息汇总 |
-| **Export Site Coor** | 测点坐标文本（工区级） |
-| **Export KMZ** / **Export Normal KML** | 测点地理分布 |
+| **顶部工具栏** | 输出格式（PNG / BMP / TIF / SVG / PDF）、DPI、输出目录、出图模式、文件名模板、zip 打包 |
+| **左侧测点树** | 工区 → 分组 → 测点三级勾选树，支持关键字搜索和全选 / 全不选 / 展开 / 折叠 |
+| **中央预览** | 所选测点的成图预览，预览随勾选即时刷新 |
+| **右侧参数面板** | 五页：**图面**（尺寸、标题、图例）、**曲线**（分量、符号、线型）、**倾子与相位张量**、**坐标轴**（范围、刻度、对数）、**叠加与剔点** |
+| **底部状态栏** | 批量进度与结果统计 |
 
----
+### 出图模式
 
-### EDI 文件结构参考
+![出图：剖面对比](../_static/images/shots/ch7_02_batchplot_profile.png)
 
-```text
->HEAD
-    DATAID=MTSurvey2024
-    PROJECT=Area1
-    SURVEY=Line1
-    YEAR=2024
-    MONTH=01
-    DAY=15
-    PROJLAT=30.5
-    PROJLONG=120.5
-    PROJELEV=150.5
-    ACQBY=MTTeam
-    FILEBY=MTDP v1.9.5
+| 模式 | 说明 |
+|:---|:---|
+| **单站点** | 逐站输出独立的四面板图（ρa / φ / 倾子 / 相位张量椭圆） |
+| **剖面对比** | 把勾选的多个测点按顺序排列，输出一张对比图 |
 
->INFO
-    MAXSITES=1
-    UNITS=M
-    ELEVUNIT=METERS
-    COORDINATE=Geographic
+![批量成图得到的测点图件](../_static/images/shots/ch7_03_batchplot_result.png)
 
->DEFINEMEAS
-    MAXCHAN=5
-    MAXFREQ=30
-    UNITS=M
-    REFTIM=2024-01-15 00:00:00
+> **剖面对比模式的限制**：没有中央预览，点右侧的链接在外部浏览器里查看；不支持 zip 打包。
 
->SITE
-    BIRPTIM=24
-    LAT=30:15:30
-    LONG=120:34:12
-    ELEV=150.5
-    ANGLE=0
+### 一维反演叠加与频点剔除
 
->FREQ
-    100.0000
-    80.0000
-    ...
+“叠加与剔点”页有两项功能：
 
->MTEDATA
-    FREQ=100.0
-    ZXXR=0.1234
-    ZXXI=-0.0567
-    ZXYR=1.2345
-    ZXYI=-0.7890
-    ZYXR=-1.4567
-    ZYXI=0.8901
-    ZYYR=0.0987
-    ZYYI=-0.0432
-    ...
+- **一维反演叠加**：勾选后，在视电阻率曲线上叠加一维反演的拟合响应曲线（黑色虚线；算法与[第 6 章 · 一维反演参考](chapter6.md#一维反演参考)相同，默认 ARIA），直观对比实测曲线和反演模型的响应。
+- **频点剔除表**：按测点列出各频点，勾选即剔除该频点。剔除结果在预览、导出的图件和一维反演叠加里同时生效。
 
->END
-```
+### 导出与模板
 
-#### EDI数据段详解
+![“曲线”等页签用于微调坐标轴、标题、字体和图例](../_static/images/shots/ch7_10_bp_curve_tab.png)
 
-| 段名 | 必需 | 内容 | 说明 |
-|:----:|:----:|:-----|:-----|
-| **HEAD** | 是 | 头信息 | 包含项目、日期、坐标等基本信息 |
-| **INFO** | 是 | 数据说明 | 包含数据单位、坐标系统等 |
-| **DEFINEMEAS** | 是 | 测量定义 | 定义通道数、频率数等 |
-| **SITE** | 是 | 测点信息 | 测点坐标、角度等 |
-| **FREQ** | 是 | 频率列表 | 所有频率点（Hz） |
-| **MTEDATA** | 是 | MT数据 | 阻抗、倾子、误差等 |
-| **END** | 是 | 结束标记 | 文件结束 |
+1. 左侧勾选要出图的测点，选输出格式和 DPI，指定输出目录。
+2. 在右侧参数面板按需调整图面、曲线、坐标轴等参数。
+3. 点**开始**批量输出，底部状态栏显示进度。
+4. 输出完成后，用状态栏的按钮**打开输出目录**，或把当前图**复制到剪贴板**。
 
-#### MTEDATA数据字段
+| 项目 | 说明 |
+|:---|:---|
+| **文件名模板** | 可用变量：`{site}` 测点名、`{workarea}` 工区名、`{date}` 日期、`{index}` 序号 |
+| **模板** | 当前的参数可以**保存 / 另存为**模板，最近使用的模板出现在下拉框里 |
+| **zip 打包** | 仅单站点模式支持，全部图件打包成一个 zip |
+| **图内语言** | 图内文字随界面语言切换 |
+| **PDF 导出** | 需要系统装有 Chromium 内核的浏览器（Edge、Chrome 等，自动检测）；其他格式不需要 |
 
-| 字段 | 单位 | 说明 |
-|:----:|:----:|:-----|
-| **FREQ** | Hz | 频率 |
-| **ZXXR/ZXXI** | Ω/km | 阻抗Zxx实部/虚部 |
-| **ZXYR/ZXYI** | Ω/km | 阻抗Zxy实部/虚部 |
-| **ZYXR/ZYXI** | Ω/km | 阻抗Zyx实部/虚部 |
-| **ZYYR/ZYYI** | Ω/km | 阻抗Zyy实部/虚部 |
-| **TXR/TXI** | 无量纲 | 倾子Tx实部/虚部 |
-| **TYR/TYI** | 无量纲 | 倾子Ty实部/虚部 |
-| **ZXX.VAR** | - | Zxx方差 |
-| **ZXY.VAR** | - | Zxy方差 |
-| ... | ... | ... |
-
-#### EDI版本兼容性
-
-| 版本 | 特点 | 兼容软件 |
-|:----:|:-----|:---------|
-| **SpeEDI** | 标准格式，广泛支持 | MT-Pioneer, WinGLink |
-| **ZTEDI** | 支持张量数据 | Zonge软件 |
-| **MTpyEDI** | Python兼容格式 | MTpy, SimPEG |
-| **SEG-EDI** | SEG标准格式 | 大多数商业软件 |
-
-### EDI格式验证
-
-**验证清单：**
-
-```mermaid
-graph TB
-    A[打开EDI文件] --> B{文件头完整?}
-    B -->|否| C[修复HEAD段]
-    B -->|是| D{频率列表正确?}
-    C --> B
-    D -->|否| E[检查FREQ段]
-    D -->|是| F{阻抗数据合理?}
-    E --> D
-    F -->|否| G[检查MTEDATA段]
-    F -->|是| H{方差数据存在?}
-    G --> F
-    H -->|否| I[警告：缺少误差信息]
-    H -->|是| J[✅ EDI文件有效]
-    I --> J
-    
-    style J fill:#c8e6c9
-```
-
-**数据合理性检查：**
-
-| 检查项 | 合理范围 | 异常处理 |
-|:------:|:---------|:---------|
-| **视电阻率** | 0.01 - 100000 Ω·m | 检查标定 |
-| **相位** | 0° - 90° | 检查象限 |
-| **方差** | < 50% | 增加叠加 |
-| **频率间隔** | 对数均匀 | 检查FFT设置 |
-
-### 其他导出格式
-
-#### PLT 格式
-
-PLT 用于绘图软件直接读取视电阻率/相位曲线。
-
-1. 右键测点 → **Export EDI → PLT**，在文件对话框中指定保存路径（生成 `.PLT` 文件）
-2. 测段批量：右键测段 → **Export EDIs → PLT**，选择输出目录（生成 `{测点名}.PLT`；会弹出 Data Quality 筛选确认框）
-
-> 测段/工区级 **Export Paint Data**、**Export Sites Info**、**Export Data Quality** 等辅助导出说明见下文「批量导出功能」。
-
----
+建议的做法：先在单站点模式下调好一个测点的参数并存为模板，再切换到批量勾选统一出图。
 
 ## 地理信息导出
 
-### KML格式导出
+导出的 KML / KMZ 可以在 Google Earth、QGIS、ArcGIS、Global Mapper 等软件里打开。**导出前先确认测点的经纬度已经正确设置。**
 
-**导出级别：**
-
-| 级别 | 菜单 |
-|:---|:---|
-| 工程 | 右键工程 → **Export KML** |
-| 工区 | **Export Normal KML** / **Export KMZ** / **Export Omap KML** |
-| 测段 | **Export Normal KML** / **Export KMZ** / **Export Omap KML** |
-
-**导出步骤：**
-1. 选择要导出的工程/工区/测段
-2. 右键选择相应的 KML 导出选项
-3. 在保存对话框中指定路径
-4. 用 Google Earth 或 OziExplorer/Omap 等软件打开查看
-
-**三种 KML 相关格式：**
-
-| 菜单 | 输出 | 适用场景 |
-|:---|:---|:---|
-| **Export Normal KML** | 标准 KML（坐标 + 测点名称） | Google Earth、QGIS 等通用 GIS |
-| **Export KMZ** | KML 压缩包 | 便于分发、Google Earth 直接打开 |
-| **Export Omap KML** | 基于 `OmapTemplate.kml` 模板，测点描述含曲线预览 | OziExplorer / 奥维地图等移动端 GIS |
-
-### KMZ格式导出
-
-KMZ是KML的压缩格式：
-1. 选择工区或测段
-2. 右键 **Export KMZ**
-3. 选择保存位置
-
-### KML文件结构
-
-```mermaid
-graph TB
-    A[KML Document] --> B[Folder 工区]
-    B --> C[Folder 测段]
-    C --> D[Placemark 测点]
-    D --> E[Point 坐标]
-    D --> F[Style 样式]
-    D --> G[ExtendedData]
-    A --> H[LookAt 视角]
-    
-    style A fill:#e3f2fd
-    style B fill:#e8f5e9
-    style C fill:#fff8e1
-    style D fill:#f3e5f5
-    style E fill:#e0f7fa
-```
-
-- **Document**：文档容器
-- **Folder**：文件夹组织
-- **Placemark**：地标（测点）
-- **Point**：点坐标
-- **Style**：样式定义（IconStyle、LineStyle、BalloonStyle）
-- **LookAt**：视角设置
-- **ExtendedData**：扩展数据
-
----
-
-## 坐标数据导出
-
-1. 选择工区
-2. 右键 **Export Site Coor**
-3. 选择保存位置
-
-导出内容：
-- 测点名称
-- 经度
-- 纬度
-- 高程
-
----
-
-## 批量导出功能
-
-```mermaid
-graph TB
-    A[Export Paint Data] --> E[测点名/坐标/MT参数]
-    B[Export Data Quality] --> G[质量等级汇总]
-    C[Export Site Coor] --> H[经度/纬度/高程]
-    D[Export Sites Info] --> I[测点元数据]
-```
-
-### 导出方式对照
-
-| 功能 | 保存方式 |
-|:---|:---|
-| **Export EDI**（单测点） | 文件对话框指定路径 |
-| **Export EDIs / Export EDI**（测段/工区/工程） | 选择输出文件夹；批量 EDI 会按 **Data Quality** 筛选 |
-| **Export KML / KMZ** | 保存对话框 |
-| **Export Site Coor**（工区） | 保存对话框 |
-| **Export Paint Data** | 自动写入数据目录（路径复制到剪贴板） |
-| **Export Sites Info** | 自动写入 `SitesInfo.dat` |
-| **Export Data Quality** | 自动写入 `{测段名}-DataQuality.dat` |
-
-### Export Paint Data（绘图参数）
-
-将处理结果导出为 `.dat` 文本，供外部绘图脚本或 GIS 使用。**无需选择保存路径**，文件写入对应数据目录，完成后路径会复制到剪贴板并弹窗提示。
-
-| 层级 | 菜单入口 | 主要输出文件 |
-|:---|:---|:---|
-| **测点** | 测点右键 → **Export Paint Data** | `{测点名}-{参数名}.dat`（如 `rxy`、`ryx`、`zxyp` 等） |
-| **测段** | 测段右键 → **Export Paint Data** | 汇总 `{测段名}-Paint.dat`；各频点 `{频率}-PhaseTensor.dat`；各测点参数文件；`{测段名}-Coor.dat` |
-| **工区** | 工区右键 → **Export Paint Data** | 对该工区下各测段导出 `{测段名}-Paint.dat` 与各测点 `{测点名}-{参数名}.dat` |
-
-单点文件格式：首行 `#Fre 参数名`，之后每行「频率 + 数值」。Python 绘图示例见 [绘图教程](../tutorial/plotting.md)。
-
-### Export Data Quality（质量汇总）
-
-与上文「数据质量控制」中说明一致：右键测段 → **Export Data Quality**，生成 `{测段名}-DataQuality.dat`。
-
-### Export Site Coor / Export Sites Info
-
-| 菜单 | 层级 | 保存方式 | 输出 |
+| 右键对象 | 菜单 | 输出 | 适用场景 |
 |:---|:---|:---|:---|
-| **Export Site Coor** | 工区 | 保存对话框 | 每行 `测点名 经度 纬度 高程` |
-| **Export Sites Info** | 测段或工区 | 自动写入数据目录 | `SitesInfo.dat`（逗号分隔，每行一个测点） |
+| 工程 | **Export KML** | 标准 KML | Google Earth、QGIS 等 |
+| 工区 / 分组 | **Export Normal KML** | 标准 KML（坐标 + 测点名称） | Google Earth、QGIS 等 |
+| 工区 / 分组 | **Export KMZ** | KML 压缩包 | 便于分发，Google Earth 直接打开 |
+| 工区 / 分组 | **Export Omap KML** | 测点描述里带曲线预览 | OziExplorer、奥维地图等 |
 
-**SitesInfo.dat 字段**（按列顺序，逗号分隔）：
+操作：右键工程、工区或分组 → 选择相应的导出菜单 → 指定保存位置。
 
-测点名、表文件名、Ex 电极长、Ey 电极长、采集盒 ID、Hx/Hy/Hz 传感器 ID、H 站关联、经度、纬度、高程、开始时间、结束时间
+## 坐标、测点信息与质量等级
 
-> 工区级导出汇总该工区**全部测段**测点；测段级仅含本测段。导出后数据目录路径会复制到剪贴板并弹窗提示。
-
----
-
-## 曲线数据与图像导出
-
-### 数值数据（推荐）
-
-日常批量导出曲线参数请用 **Export Paint Data**（测点/测段/工区右键），再配合 [Python 绘图教程](../tutorial/plotting.md) 作图。
-
-### 多测点对比导出
-
-**Tools → 多测点曲线对比** 对话框内提供 **Export Data**（CSV）与 **Export Image**（PNG）按钮，用于跨测点对比结果。
-
-### 图表图像
-
-Edit Spectrum 内图表及多测点对比窗口支持导出 PNG 等位图；矢量格式（EMF/WMF）视 TeeChart 版本与窗口而定。
-
----
-
-## 数据质量控制
-
-测点有两套独立标记，用途不同：
-
-| 功能 | 入口 | 作用 |
+| 菜单 | 右键对象 | 输出 |
 |:---|:---|:---|
-| **Set Process Status** | 测点右键 | 切换「已处理/未处理」状态（再次点击可取消），便于在工程树中区分进度 |
-| **Data Quality** | 测点右键子菜单 | 设置质量等级（Perfect → Unqualified），用于质检与批量导出 |
+| **Export Site Coor** | 工区 | 每行 `测点名 经度 纬度 高程` |
+| **Export Sites Info** | 分组 / 工区 | `SitesInfo.dat`，每行一个测点（工区级包含全部分组） |
+| **Export Data Quality** | 分组 | `{分组名}-DataQuality.dat`，每行 `测点名 等级号` |
 
-### 数据质量标记
+**SitesInfo.dat 的字段**（逗号分隔）：测点名、表文件名、Ex 电极长、Ey 电极长、采集盒 ID、Hx / Hy / Hz 传感器 ID、H 站关联、经度、纬度、高程、开始时间、结束时间。
 
-在测点右键 **Data Quality** 中设置（子菜单标题会显示当前等级，如 `DataQuality: Good`）；选中测点后也可用 **Alt+数字键 1–5** 快速设级，**Alt+方向键** 逐级调整，工程树节点颜色随等级变化。
+## 曲线数值导出
 
-| 等级 | 说明 |
-|-----|------|
-| Perfect | 优秀 |
-| Good | 良好 |
-| Well | 较好 |
-| Qualified | 合格 |
-| Unqualified | 不合格 |
+**Export Paint Data**（测点 / 分组 / 工区右键）把处理结果导出为 `.dat` 文本，供外部绘图脚本或 GIS 使用。不用选保存路径，文件直接写进对应的数据目录。
 
-### 批量质量导出
+| 右键对象 | 输出文件 |
+|:---|:---|
+| 测点 | `{测点名}-{参数名}.dat`（参数如 `rxy`、`ryx`、`zxyp`） |
+| 分组 | 汇总的 `{分组名}-Paint.dat`、各频点的 `{频率}-PhaseTensor.dat`、各测点的参数文件、`{分组名}-Coor.dat` |
+| 工区 | 对工区下的每个分组各导出一套 |
 
-1. 为各测点设置 **Data Quality** 等级
-2. 右键测段 → **Export Data Quality**
-3. 在测段数据目录生成 `{测段名}-DataQuality.dat`（每行 `测点名 等级号`；文件中等级号为 **1–5**，对应 Perfect→Unqualified），路径会复制到剪贴板并弹窗提示
+单测点文件的格式：首行是 `#Fre 参数名`，之后每行是“频率 + 数值”。用 Python 读取和绘图的例子见[绘图教程](../tutorial/plotting.md)。
 
----
+分组右键 **Import Sites Distant For Paint** 可以从一个 `.txt` 文件导入各测点到参考点的距离（每行一个数值，行数须与分组里的测点数一致，第 *n* 行对应分组列表里的第 *n* 个测点），供绘图时使用。
 
-## 与GIS软件联动
+## HTML 测点报告
 
-MTDP导出的地理数据可与以下软件联动：
+**正式报告**：右键测点 → **Export HTML Report (ECharts)**，输出带交互曲线的 HTML 测点报告。图面内容在 **MTDP Setting → Site HTML Settings** 里设置。
 
-```mermaid
-graph TB
-    A[KML/KMZ文件] --> B[Google Earth]
-    A --> C[QGIS]
-    A --> D[ArcGIS]
-    A --> E[Global Mapper]
-    
-    style A fill:#e3f2fd
-    style B fill:#c8e6c9
-```
+![MTDP 设置 → 测点 HTML 设置](../_static/images/shots/ch7_09_html_setting.png)
 
-- **Google Earth**：查看测点空间分布
-- **QGIS**：进行空间分析和制图
-- **ArcGIS**：专业GIS处理
-- **Global Mapper**：多格式数据集成
-
-> **提示**：导出KML/KMZ前，请确保测点的经纬度坐标已正确设置。
-
----
-
-## 工程文件备份
-
-### 自动备份
-
-- 每次 **Save Project** 时自动创建 `{工程名}.MTDPE-yyyy-MM-dd-hh-mm-ss` 备份
-- 工程目录最多保留 **9 份**时间戳备份
-
-也可使用 **Project → Restore AutoSave** 恢复自动保存的版本。
-
----
+**快速预览**：右键测点 → **Export HTML**，弹出预览窗口，点 **Preview** 在右侧浏览器里渲染曲线。它只是预览，不生成报告文件。
 
 ## 时间序列导出
 
-### GMT 格式（测点）
+- **测点**：右键 Phoenix 测点 → **Export GMT TS**，时间序列以 GMT 兼容格式写入测点数据目录。目前主要支持 Phoenix 格式的测点。
+- **单个文件**：**Tools → TS Convert → TS -> GMT**（或 **TS -> GMT(Second)**），选择 `.ts`、`.tbl` 等时间序列文件，转换结果保存在源文件所在的目录。
 
-1. 右键 Phoenix 测点 → **Export GMT TS**
-2. 时间序列导出为 GMT 兼容格式，输出到测点数据目录
+## RhoPlus 预测导出
 
-> 目前 **Export GMT TS** 主要支持 Phoenix 格式测点；其他仪器测点可能无法使用此功能。
+右键测点 → **Export RhoPlus Predict**，在测点数据目录生成两个文件：
 
-### 独立时间序列转 GMT
+- `{测点名}-Rhoplus.dat`：一维反演的响应曲线（两个方向的视电阻率和相位）。文件名沿用旧名，实际用的是当前选择的一维反演算法，默认 ARIA。
+- `{测点名}-Predict.dat`：AI 模型重构（曲线预测）得到的四个分量的视电阻率和相位。
 
-用于不通过工程、直接打开时间序列文件的场景：
+两个文件配合 Edit Spectrum 里的约束选谱使用；一维反演算法的切换见[第 6 章 · 一维反演参考](chapter6.md#一维反演参考)。
 
-1. 选择 **Tools → TS Convert → TS -> GMT** 或 **TS -> GMT(Second)**
-2. 选择 `.ts`、`.tbl` 等时间序列文件
-3. 转换后的 GMT 文件保存在源文件同目录
+## 数据质量标记
 
-### HTML 曲线预览
+测点有两个独立标记，用途不同：
 
-1. 右键测点 → **Export HTML**
-2. 打开 HTML 导出预览窗口，查看视电阻率/相位曲线
+| 功能 | 入口 | 作用 |
+|:---|:---|:---|
+| **Set Process Status** | 测点右键 | 切换“已处理 / 未处理”状态，在工程树里区分进度；工程树图标即时更新 |
+| **Data Quality** | 测点右键子菜单 | 设置质量等级，用于批量导出 EDI 时的筛选；工程树节点的颜色随等级变化 |
 
-> **Export HTML** 用于曲线预览与测试导出，并非完整的批量报告生成功能。
+![测点右键 → 数据质量](../_static/images/shots/ch7_06_quality_menu.png)
 
-### RhoPlus 预测导出
+| 英文界面 | 中文界面 | 快捷键 |
+|:---|:---|:---|
+| Perfect | 完美 | Alt+1 |
+| Good | 良好 | Alt+2 |
+| Fair | 一般 | Alt+3 |
+| Pass | 合格 | Alt+4 |
+| Fail | 不合格 | Alt+5 |
 
-完成阻抗估计后，可将 Rhoplus 相关结果导出为数据文件：
+选中测点后也可以用 **Alt+↑ / →** 把等级调好一级，**Alt+↓ / ←** 调差一级。
 
-1. 右键测点 → **Export RhoPlus Predict**
-2. 自动写入测点数据目录：
-   - `{测点名}-Rhoplus.dat` — Rhoplus 拟合曲线
-   - `{测点名}-Predict.dat` — 预测/约束结果
-3. 两个文件路径会复制到剪贴板
-
-> 与 Edit Spectrum 内 **GA → Rhoplus MOGA** 等筛选配合使用；Rhoplus 原理见第 2 章（可选阅读）。
-
----
+```{admonition} 怎么用质量等级
+:class: tip
+新导入的测点默认都是“完美”。软件不会自动评定质量，等级完全由处理人员自己标记。实际用法是：把不打算交付的测点标成“**不合格**”，批量导出 EDI 时在确认框里选**是**，这些测点就被跳过；一个都没标时，选“是”就是全部导出。
+```

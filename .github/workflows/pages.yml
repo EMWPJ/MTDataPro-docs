@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -23,44 +23,34 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Build HTML
         run: sphinx-build -b html source _build/html
+      - name: Check links and publish the same PDF as Desktop
+        run: |
+          python -I scripts/checklinks.py
+          cp pdf_output/mtdatapro.pdf _build/html/mtdatapro.pdf
+          python - <<'PY'
+          import hashlib, json, os, re
+          from pathlib import Path
+          root = Path('_build/html')
+          version = re.search(r'^release\s*=\s*"([0-9.]+)"', Path('source/conf.py').read_text(), re.M)[1]
+          pdf = hashlib.sha256((root / 'mtdatapro.pdf').read_bytes()).hexdigest()
+          status = dict(version=version, commit=os.environ['GITHUB_SHA'], pdf_sha256=pdf)
+          (root / 'manual-version.json').write_text(json.dumps(status))
+          PY
+      - name: Upload release PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: MTDataPro-PDF
+          path: pdf_output/mtdatapro.pdf
+          if-no-files-found: error
       - name: Upload HTML artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: _build/html
-
-  build-pdf:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-      - name: Build LaTeX
-        run: sphinx-build -b latex source _build/latexpdf
-      - name: Build PDF with XeLaTeX
-        uses: xu-cheng/texlive-action@v3
-        with:
-          texlive_version: '2025'
-          scheme: 'full'
-          run: |
-            apk add font-noto-cjk || true
-            cd _build/latexpdf
-            latexmk -pdf -f -file-line-error -interaction=nonstopmode *.tex
-        timeout-minutes: 30
-      - name: Upload PDF artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: MTDataPro-PDF
-          path: _build/latexpdf/*.pdf
 
   build-docx:
     runs-on: ubuntu-latest
@@ -70,7 +60,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
       - name: Install pandoc
         run: |
           curl -sL https://github.com/jgm/pandoc/releases/download/3.1.13/pandoc-3.1.13-linux-amd64.tar.gz | tar xz
@@ -80,7 +70,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Build HTML
-        run: sphinx-build -b html source _build/html
+        run: sphinx-build -b singlehtml source _build/html
       - name: Build DOCX
         run: |
           pandoc _build/html/index.html \
@@ -107,7 +97,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   create-release:
-    needs: [build-pdf, build-docx]
+    needs: [deploy-pages, build-docx]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -125,13 +115,12 @@ jobs:
       - name: Create Release
         uses: ncipollo/release-action@v1
         with:
-          artifacts: |
-            artifacts/*.pdf
-            artifacts/*.docx
+          artifacts: "artifacts/*.pdf,artifacts/*.docx"
+          artifactErrorsFailBuild: true
           draft: false
           prerelease: false
           generateReleaseNotes: true
-          commit: main
+          commit: ${{ github.sha }}
           tag: release-${{ github.run_id }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

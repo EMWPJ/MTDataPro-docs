@@ -1,6 +1,14 @@
-# MTDataPro 数据导出与 Python 绘图教程
+{.unnumbered}
+# Python 绘图教程
 
-本章节介绍如何使用 MTDataPro 导出的数据配合 Python 脚本进行高质量科学绘图。
+```{admonition} 关于本教程
+:class: keypoints
+- 本教程是**选读**：软件内的 **Tools → Batch Plot**（批量成图）已经能满足日常出图；需要自行调整版式或批量对比时再用 Python。
+- 数据来自软件的 **Export Paint Data**（见 [第 7 章](../chapters/chapter7.md)），示例脚本针对这些导出文件的格式编写。
+- 需要 Python 3 与 matplotlib、numpy 环境；不熟悉 Python 可先跳过。
+```
+
+本教程介绍如何使用 MTDataPro 导出的数据配合 Python 脚本进行科学绘图。
 
 ## 数据导出
 
@@ -9,8 +17,8 @@
 ### 导出步骤
 
 1. 确认测点已完成 **FFT Process** 与 **Edit Spectrum** 筛选保存
-2. 右键**测点** → **Export Paint Data**（单点）；或右键**测段** → **Export Paint Data**（含汇总与相位张量）；工区层级可批量导出各测段
-3. 文件自动写入对应**数据目录**（非另存对话框）；完成后路径会复制到剪贴板
+2. 右键**测点** → **Export Paint Data**（单点）；或右键**分组** → **Export Paint Data**（含汇总与相位张量）；工区层级可批量导出各分组
+3. 文件自动写入对应的**数据目录**，不用选择保存位置（数据目录就是测点属性对话框里的“测点路径”）
 
 导出内容包含视电阻率（`rxy`、`ryx`）、相位（`zxyp`、`zyxp`）、方差、倾子、相位张量等参数，详见下表。完整说明见 [第 7 章 · Export Paint Data](../chapters/chapter7.md)。
 
@@ -31,13 +39,13 @@
 | `{name}-tzyr.dat` | 倾子 Ty 实部 | 复数形式 |
 | `{name}-tzyi.dat` | 倾子 Ty 虚部 | 复数形式 |
 
-**测段批量**（写入测段数据目录，额外文件）：
+**分组批量**（写入分组数据目录，额外文件）：
 
 | 文件名 | 内容 |
 |:------|:-----|
-| `{测段名}-Paint.dat` | 全测段各频点 MT 参数汇总表 |
+| `{分组名}-Paint.dat` | 全分组各频点 MT 参数汇总表 |
 | `{频率}-PhaseTensor.dat` | 该频点下各测点的相位张量 α、β、PtMax、PtMin 等 |
-| `{测段名}-Coor.dat` | 测点经纬度高程 |
+| `{分组名}-Coor.dat` | 测点经纬度高程 |
 
 ---
 
@@ -48,6 +56,12 @@
 ```bash
 pip install numpy matplotlib pdf2image PyPDF2 shapely pyproj
 ```
+
+**怎么运行脚本**：
+
+1. 把下面的脚本保存为 `.py` 文件（文件名与标题一致，如 `PlotFullZ-Single.py`）。
+2. 打开脚本，把开头的 `path` 改成你自己的数据目录（Export Paint Data 写入的那个文件夹），`name` 改成测点名。Windows 路径前面的 `r` 不要去掉，它让反斜杠原样保留。
+3. 在命令行里运行 `python PlotFullZ-Single.py`，图片显示在弹出的窗口里，或按脚本里的设置保存到 `path`。
 
 ### matplotlib 学术绘图配置
 
@@ -200,6 +214,8 @@ for i, name in enumerate(names):
     ryx = np.loadtxt(f'{path}\\{name}\\{name}-ryx.dat')[:, 1]
     pxy = np.loadtxt(f'{path}\\{name}\\{name}-zxyp.dat')[:, 1]
     pyx = np.loadtxt(f'{path}\\{name}\\{name}-zyxp.dat')[:, 1]
+    rxy_var = np.loadtxt(f'{path}\\{name}\\{name}-rxyvar.dat')[:, 1]
+    ryx_var = np.loadtxt(f'{path}\\{name}\\{name}-ryxvar.dat')[:, 1]
     
     # 计算子图位置
     row = (i // ncols) * 2
