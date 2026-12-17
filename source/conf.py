@@ -2,7 +2,7 @@
 copyright = "2026, 王培杰"
 author = "王培杰"
 version = "1.9"
-release = "1.9.8.14"
+release = "1.9.8.15"
 
 exclude_patterns = ["chapters/chapter5-tdn.md"]  # TDN 未开发成熟, 暂不发布
 language = "zh_CN"
