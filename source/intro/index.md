@@ -25,7 +25,7 @@ MTDataPro（Magnetotelluric Data Processing）用于大地电磁测深数据的�
   title = {MTDataPro: A Professional Magnetotelluric Data Processing Software},
   author = {王培杰},
   year = {2026},
-  version = {1.9.8.16},
+  version = {1.9.8.17},
   url = {https://github.com/EMWPJ/MTDataPro-docs}
 }
 ```
